@@ -2,6 +2,8 @@
 
 #### Projeto desenvolvido como parte do Desafio de Projeto da **DIO (Digital Innovation One)**, **Bootcamp Santander Dados com Python e IA**, focado em Machine Learning aplicado a dados financeiros reais e altamente desbalanceados, acompanhado de um painel interativo em **Streamlit**.
 
+> 🌐 **Acesse a aplicação online:** [Anti-Fraud AI Dashboard no Streamlit](https://gxynwdc2udp6rz7kbsznb5.streamlit.app/)
+
 ---
 
 ## 🛠️ Stack Tecnológica
